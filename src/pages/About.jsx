@@ -1,0 +1,1 @@
+export default function About() { return <div className="pt-20"><section className="py-20 bg-primary-600 text-white"><div className="container"><h1 className="text-5xl font-bold">About Us</h1></div></section></div>; }
